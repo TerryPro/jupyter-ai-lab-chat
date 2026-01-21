@@ -1,0 +1,81 @@
+/*
+ * Copyright (c) Jupyter Development Team.
+ * Distributed under the terms of the Modified BSD License.
+ */
+
+/*
+  See the JupyterLab Developer Guide for useful CSS Patterns:
+  https://jupyterlab.readthedocs.io/en/stable/developer/css.html
+*/
+
+@import url('./chat.css');
+@import url('./input.css');
+@import url('./chat-settings.css');
+
+.jp-chat-widget {
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  background: var(--jp-layout-color0);
+}
+
+.jp-chat-connection-status {
+  padding: 8px 12px;
+  color: var(--jp-ui-font-color2);
+  font-size: var(--jp-ui-font-size1);
+}
+
+.jp-chat-history {
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.jp-chat-messages {
+  height: 100%;
+  overflow: auto;
+  padding: 0px 0px;
+}
+
+.jp-chat-empty {
+  color: var(--jp-ui-font-color2);
+}
+
+.jp-chat-input-wrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--jp-border-color1);
+  background: var(--jp-layout-color0);
+}
+
+.jp-chat-input {
+  flex: 1 1 auto;
+  resize: none;
+  border: 1px solid var(--jp-border-color1);
+  border-radius: 4px;
+  padding: 8px 10px;
+  font: var(--jp-ui-font-size1) var(--jp-ui-font-family);
+  color: var(--jp-ui-font-color1);
+  background: var(--jp-layout-color0);
+  outline: none;
+}
+
+.jp-chat-input:focus {
+  border-color: var(--jp-brand-color1);
+}
+
+.jp-chat-send-button {
+  min-width: 64px;
+  height: 32px;
+  border-radius: 4px;
+  border: 1px solid var(--jp-border-color1);
+  background: var(--jp-layout-color1);
+  color: var(--jp-ui-font-color1);
+}
+
+.jp-chat-send-button:disabled {
+  opacity: 0.6;
+}

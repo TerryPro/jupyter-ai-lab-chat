@@ -1,0 +1,124 @@
+/*
+ * Copyright (c) Jupyter Development Team.
+ * Distributed under the terms of the Modified BSD License.
+ */
+
+.jp-chat-rendered-markdown {
+  position: relative;
+}
+
+.jp-chat-rendered-markdown hr {
+  color: #00000026;
+  background-color: transparent;
+}
+
+.jp-chat-rendered-markdown .jp-RenderedHTMLCommon > :last-child {
+  margin-bottom: 0;
+}
+
+/*
+ * Selectors must be nested in `.jp-ThemedContainer` to have a higher
+ * specificity than selectors in rules provided by JupyterLab.
+ *
+ * See: https://jupyterlab.readthedocs.io/en/latest/extension/extension_migration.html#css-styling
+ * See also: https://github.com/jupyterlab/jupyter-ai/issues/1090
+ */
+.jp-ThemedContainer .jp-chat-rendered-markdown.jp-chat-welcome-message {
+  padding: 0 1em;
+}
+
+.jp-ThemedContainer .jp-chat-rendered-markdown .jp-RenderedHTMLCommon {
+  padding-right: 0;
+}
+
+.jp-ThemedContainer .jp-chat-rendered-markdown pre {
+  background-color: var(--jp-cell-editor-background);
+  overflow-x: auto;
+  white-space: pre;
+  margin: 0;
+  padding: 4px 6px;
+  border: var(--jp-border-width) solid var(--jp-cell-editor-border-color);
+}
+
+.jp-ThemedContainer .jp-chat-rendered-markdown pre > code {
+  background-color: inherit;
+  overflow-x: inherit;
+  white-space: inherit;
+}
+
+.jp-ThemedContainer .jp-chat-rendered-markdown mjx-container {
+  font-size: 119%;
+}
+
+.jp-chat-toolbar {
+  visibility: hidden;
+  position: absolute;
+  right: 2px;
+  top: 2px;
+  font-size: var(--jp-ui-font-size0);
+  color: var(--jp-ui-font-color3);
+}
+
+.jp-chat-toolbar:hover {
+  cursor: pointer;
+  color: var(--jp-ui-font-color2);
+}
+
+.jp-chat-rendered-markdown:hover .jp-chat-toolbar {
+  visibility: visible;
+}
+
+.jp-chat-toolbar > .jp-ToolbarButtonComponent {
+  margin-top: 0;
+}
+
+.jp-chat-navigation {
+  position: absolute;
+  right: 10px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  min-width: 0;
+}
+
+.jp-chat-navigation-unread {
+  border: solid 2px var(--jp-cell-inprompt-font-color);
+}
+
+.jp-chat-navigation::part(control) {
+  padding: 0;
+}
+
+.jp-chat-navigation-top {
+  top: 10px;
+}
+
+.jp-chat-navigation-top svg {
+  transform: rotate(180deg);
+}
+
+.jp-chat-navigation-bottom {
+  bottom: 120px;
+}
+
+.jp-chat-mention {
+  border-radius: 4px;
+  padding: 2px 0;
+  font-weight: bold;
+}
+
+/*
+ * Normalize markdown headers to have consistent font size.
+ */
+.jp-ThemedContainer .jp-chat-rendered-markdown h1,
+.jp-ThemedContainer .jp-chat-rendered-markdown h2,
+.jp-ThemedContainer .jp-chat-rendered-markdown h3,
+.jp-ThemedContainer .jp-chat-rendered-markdown h4,
+.jp-ThemedContainer .jp-chat-rendered-markdown h5,
+.jp-ThemedContainer .jp-chat-rendered-markdown h6 {
+  font-size: 1.1em;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
